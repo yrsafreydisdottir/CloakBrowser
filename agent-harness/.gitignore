@@ -1,0 +1,4 @@
+state/*.json
+snapshots/*.tar.gz
+snapshots/*.json
+__pycache__/
